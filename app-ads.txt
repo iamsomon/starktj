@@ -1,3 +1,5 @@
+yandex.com, 99368458, DIRECT
+yango-ads.com, 99368458, DIRECT
 google.com, pub-3905366714947481, DIRECT, f08c47fec0942fa0
 e-planning.net, 2f3a04630ba9ba3f, RESELLER, c1ba615865ed87b2
 pubmatic.com, 165157, RESELLER, 5d62403b186f2ace
